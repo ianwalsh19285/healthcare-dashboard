@@ -1,0 +1,28 @@
+# Quarto render/cache
+.quarto/
+*_cache/
+*_files/
+
+# Rendered output
+*.html
+_site/
+_book/
+
+# Python / Jupyter noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data Sources
+*.csv
+
+# Shiny App Things
+rsconnect/
+.Rhistory
+.RData
+.Rproj.user/
