@@ -7,8 +7,10 @@ Interactive Shiny dashboard built with synthetic CMS-style patient data to demon
 * **Ian Walsh**
 * **Brianna Lee**
 
-[View Ian's full project summary](https://ianwalsh19285.github.io/projects/healthcare-dashboard/)
-[View the Shiny Web Application](https://icwalsh.shinyapps.io/Sample-Healthcare-Dashboard/)
+## Links 
+
+* [View Ian's full project summary](https://ianwalsh19285.github.io/projects/healthcare-dashboard/)
+* [View the Shiny Web Application](https://icwalsh.shinyapps.io/Sample-Healthcare-Dashboard/)
 
 ### Repo Structure
 
@@ -21,4 +23,4 @@ Interactive Shiny dashboard built with synthetic CMS-style patient data to demon
 
 ### Notes
 
-This project uses synthetic CMS-style patient data for demonstration purposes only and is intended as a portfolio example of dashboard design, interaction patterns, and healthcare analytics.
+This project uses synthetic CMS-style patient data for demonstration purposes only and is intended as a portfolio example of dashboard design, interaction patterns, and healthcare analytics.  
